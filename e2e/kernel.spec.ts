@@ -46,7 +46,8 @@ test("without 'wasm-unsafe-eval' the kernel is refused: the CSP is enforced, in 
   const errors = watchErrors(page, browserName);
   // Every response (the page, the worker script, the .wasm) gets the CSP without the one addition.
   await context.route('**/*', async (route) => {
-    const res = await route.fetch();
+    // gzip: the live host answers Firefox in zstd, which route.fetch passes on still packed
+    const res = await route.fetch({ headers: { ...route.request().headers(), 'accept-encoding': 'gzip' } });
     const headers = { ...res.headers() };
     if (headers['content-security-policy']) headers['content-security-policy'] = headers['content-security-policy'].replace(" 'wasm-unsafe-eval'", '');
     await route.fulfill({ response: res, headers });
