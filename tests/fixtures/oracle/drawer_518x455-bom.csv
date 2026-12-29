@@ -1,0 +1,8 @@
+box,variant,turned_180,qty,file,mass_g_each
+envelope_119,05_corner_NE,False,1,envelope_119_05_corner_NE.stl,108.9
+envelope_119,06_corner_NW,True,1,envelope_119_06_corner_NW.stl,108.9
+envelope_119,08_edge_NSE,False,2,envelope_119_08_edge_NSE.stl,112.7
+postcard_a6,07_edge_EWN,False,3,postcard_a6_07_edge_EWN.stl,85.6
+postcard_a6,07_edge_EWN,True,3,postcard_a6_07_edge_EWN.stl,85.6
+postcard_a6,09_interior,False,18,postcard_a6_09_interior.stl,89.4
+utility_tray_29_2u,01_row_end,True,4,utility_tray_29_2u_01_row_end.stl,57.3

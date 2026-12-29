@@ -1,0 +1,10 @@
+/*
+ * Every stylesheet of the page. index.html links this file, so it blocks the first paint in development as it does
+ * in the build. The fonts are self-hosted (the CSP allows fonts from 'self' only), the weights design v2 uses.
+ */
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/400-italic.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import './app.css';

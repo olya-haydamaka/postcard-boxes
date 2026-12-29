@@ -1,0 +1,10 @@
+{
+  // Tests, parity checks, end-to-end tests and build configs: Node types allowed. Each package's src (and the app)
+  // has its own, stricter tsconfig (packages/*/tsconfig.json, apps/*/tsconfig.json); `npm run typecheck` runs all.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node"]
+  },
+  "include": ["packages/*/test", "tests", "e2e", "scripts/*.ts", "vitest.config.ts", "playwright.config.ts", "playwright.screenshots.config.ts", "apps/*/vite.config.ts"]
+}

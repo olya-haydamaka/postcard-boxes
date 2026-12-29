@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+.wrangler/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Claude Code: the agent's working notes and local settings stay on this machine.
+CLAUDE.md
+CLAUDE.local.md
+.claude/

@@ -1,0 +1,15 @@
+{
+  "name": "@boxes/commands",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The command/query layer the UI and agents share: project document, catalogue, session with journal and undo, plan rendering, export plan.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@boxes/core": "*",
+    "@boxes/kinds": "*",
+    "typebox": "1.4.13"
+  }
+}

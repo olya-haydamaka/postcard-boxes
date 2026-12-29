@@ -1,0 +1,9 @@
+{
+  // The MCP server runs in Node: Node types allowed here (and only here among the packages).
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node"]
+  },
+  "include": ["src"]
+}

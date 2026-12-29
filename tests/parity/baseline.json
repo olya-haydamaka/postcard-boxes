@@ -1,0 +1,214 @@
+{
+ "v4_solid_separator/postcard_box_v4_solid_00_single.stl": {
+  "symDiff": 0.058168,
+  "volumeDelta": 0.002379
+ },
+ "v4_solid_separator/postcard_box_v4_solid_01_row_end.stl": {
+  "symDiff": 0.061052,
+  "volumeDelta": -0.002823
+ },
+ "v4_solid_separator/postcard_box_v4_solid_02_row_middle.stl": {
+  "symDiff": 0.063776,
+  "volumeDelta": -0.002488
+ },
+ "v4_solid_separator/postcard_box_v4_solid_03_stack_end.stl": {
+  "symDiff": 0.064253,
+  "volumeDelta": -0.003075
+ },
+ "v4_solid_separator/postcard_box_v4_solid_04_stack_middle.stl": {
+  "symDiff": 0.065825,
+  "volumeDelta": -0.001072
+ },
+ "v4_solid_separator/postcard_box_v4_solid_05_corner_NE.stl": {
+  "symDiff": 0.06709,
+  "volumeDelta": -0.008278
+ },
+ "v4_solid_separator/postcard_box_v4_solid_06_corner_NW.stl": {
+  "symDiff": 0.06628,
+  "volumeDelta": -0.00274
+ },
+ "v4_solid_separator/postcard_box_v4_solid_07_edge_EWN.stl": {
+  "symDiff": 0.069126,
+  "volumeDelta": -0.007943
+ },
+ "v4_solid_separator/postcard_box_v4_solid_08_edge_NSE.stl": {
+  "symDiff": 0.068865,
+  "volumeDelta": -0.006254
+ },
+ "v4_solid_separator/postcard_box_v4_solid_09_interior.stl": {
+  "symDiff": 0.069851,
+  "volumeDelta": -0.00592
+ },
+ "v4_envelope/postcard_box_v4_solid_env_00_single.stl": {
+  "symDiff": 0.179765,
+  "volumeDelta": -0.034394
+ },
+ "v4_envelope/postcard_box_v4_solid_env_01_row_end.stl": {
+  "symDiff": 0.182947,
+  "volumeDelta": -0.008601
+ },
+ "v4_envelope/postcard_box_v4_solid_env_02_row_middle.stl": {
+  "symDiff": 0.184701,
+  "volumeDelta": -0.010568
+ },
+ "v4_envelope/postcard_box_v4_solid_env_03_stack_end.stl": {
+  "symDiff": 0.184833,
+  "volumeDelta": -0.037833
+ },
+ "v4_envelope/postcard_box_v4_solid_env_04_stack_middle.stl": {
+  "symDiff": 0.186865,
+  "volumeDelta": -0.038164
+ },
+ "v4_envelope/postcard_box_v4_solid_env_05_corner_NE.stl": {
+  "symDiff": 0.18506,
+  "volumeDelta": -0.01204
+ },
+ "v4_envelope/postcard_box_v4_solid_env_06_corner_NW.stl": {
+  "symDiff": 0.190121,
+  "volumeDelta": -0.039809
+ },
+ "v4_envelope/postcard_box_v4_solid_env_07_edge_EWN.stl": {
+  "symDiff": 0.187646,
+  "volumeDelta": -0.014016
+ },
+ "v4_envelope/postcard_box_v4_solid_env_08_edge_NSE.stl": {
+  "symDiff": 0.186951,
+  "volumeDelta": -0.012352
+ },
+ "v4_envelope/postcard_box_v4_solid_env_09_interior.stl": {
+  "symDiff": 0.194479,
+  "volumeDelta": -0.014327
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_00_single.stl": {
+  "symDiff": 0.053739,
+  "volumeDelta": 0.004
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_01_row_end.stl": {
+  "symDiff": 0.056432,
+  "volumeDelta": -0.001202
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_02_row_middle.stl": {
+  "symDiff": 0.058346,
+  "volumeDelta": -0.000867
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_03_stack_end.stl": {
+  "symDiff": 0.059383,
+  "volumeDelta": -0.001454
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_04_stack_middle.stl": {
+  "symDiff": 0.060957,
+  "volumeDelta": 0.000548
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_05_corner_NE.stl": {
+  "symDiff": 0.06247,
+  "volumeDelta": -0.006657
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_06_corner_NW.stl": {
+  "symDiff": 0.0606,
+  "volumeDelta": -0.00112
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_07_edge_EWN.stl": {
+  "symDiff": 0.063696,
+  "volumeDelta": -0.006323
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_08_edge_NSE.stl": {
+  "symDiff": 0.064246,
+  "volumeDelta": -0.004634
+ },
+ "v4_additions/postcard_open_no_separator/postcard_a6_open_09_interior.stl": {
+  "symDiff": 0.064421,
+  "volumeDelta": -0.004299
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_00_single.stl": {
+  "symDiff": 0.071502,
+  "volumeDelta": 0.000759
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_01_row_end.stl": {
+  "symDiff": 0.079214,
+  "volumeDelta": -0.004443
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_02_row_middle.stl": {
+  "symDiff": 0.081182,
+  "volumeDelta": -0.004108
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_03_stack_end.stl": {
+  "symDiff": 0.082329,
+  "volumeDelta": -0.004695
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_04_stack_middle.stl": {
+  "symDiff": 0.083903,
+  "volumeDelta": -0.002693
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_05_corner_NE.stl": {
+  "symDiff": 0.085251,
+  "volumeDelta": -0.009898
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_06_corner_NW.stl": {
+  "symDiff": 0.082312,
+  "volumeDelta": -0.004361
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_07_edge_EWN.stl": {
+  "symDiff": 0.085243,
+  "volumeDelta": -0.009564
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_08_edge_NSE.stl": {
+  "symDiff": 0.087028,
+  "volumeDelta": -0.007875
+ },
+ "v4_additions/postcard_triple_2_separators/postcard_a6_triple_09_interior.stl": {
+  "symDiff": 0.085968,
+  "volumeDelta": -0.00754
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_00_single.stl": {
+  "symDiff": 0.078798,
+  "volumeDelta": -0.074195
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_01_row_end.stl": {
+  "symDiff": 0.083392,
+  "volumeDelta": -0.061993
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_02_row_middle.stl": {
+  "symDiff": 0.084855,
+  "volumeDelta": -0.061637
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_03_stack_end.stl": {
+  "symDiff": 0.082113,
+  "volumeDelta": -0.075866
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_04_stack_middle.stl": {
+  "symDiff": 0.084084,
+  "volumeDelta": -0.076197
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_05_corner_NE.stl": {
+  "symDiff": 0.086792,
+  "volumeDelta": -0.063664
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_06_corner_NW.stl": {
+  "symDiff": 0.084379,
+  "volumeDelta": -0.075531
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_07_edge_EWN.stl": {
+  "symDiff": 0.0888,
+  "volumeDelta": -0.06333
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_08_edge_NSE.stl": {
+  "symDiff": 0.088617,
+  "volumeDelta": -0.063995
+ },
+ "v4_additions/envelope_adapter_1u/envelope_119_1u_09_interior.stl": {
+  "symDiff": 0.087309,
+  "volumeDelta": -0.06366
+ },
+ "v4_additions/utility_tray_29_2u/utility_tray_29_2u_00_single.stl": {
+  "symDiff": 0.024176,
+  "volumeDelta": 0.013122
+ },
+ "v4_additions/utility_tray_29_2u/utility_tray_29_2u_01_row_end.stl": {
+  "symDiff": 0.03311,
+  "volumeDelta": 0.007599
+ },
+ "v4_additions/utility_tray_29_2u/utility_tray_29_2u_02_row_middle.stl": {
+  "symDiff": 0.038178,
+  "volumeDelta": 0.005631
+ }
+}

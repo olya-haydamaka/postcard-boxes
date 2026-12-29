@@ -1,0 +1,66 @@
+{
+ "": {
+  "variant": "00_single",
+  "turned": false
+ },
+ "N": {
+  "variant": "03_stack_end",
+  "turned": false
+ },
+ "S": {
+  "variant": "03_stack_end",
+  "turned": true
+ },
+ "E": {
+  "variant": "01_row_end",
+  "turned": false
+ },
+ "W": {
+  "variant": "01_row_end",
+  "turned": true
+ },
+ "NS": {
+  "variant": "04_stack_middle",
+  "turned": false
+ },
+ "EN": {
+  "variant": "05_corner_NE",
+  "turned": false
+ },
+ "NW": {
+  "variant": "06_corner_NW",
+  "turned": false
+ },
+ "ES": {
+  "variant": "06_corner_NW",
+  "turned": true
+ },
+ "SW": {
+  "variant": "05_corner_NE",
+  "turned": true
+ },
+ "EW": {
+  "variant": "02_row_middle",
+  "turned": false
+ },
+ "ENS": {
+  "variant": "08_edge_NSE",
+  "turned": false
+ },
+ "NSW": {
+  "variant": "08_edge_NSE",
+  "turned": true
+ },
+ "ENW": {
+  "variant": "07_edge_EWN",
+  "turned": false
+ },
+ "ESW": {
+  "variant": "07_edge_EWN",
+  "turned": true
+ },
+ "ENSW": {
+  "variant": "09_interior",
+  "turned": false
+ }
+}

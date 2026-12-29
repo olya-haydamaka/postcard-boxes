@@ -1,0 +1,46 @@
+{
+  "name": "postcard-boxes",
+  "version": "26.12.0",
+  "private": true,
+  "description": "Postcard boxes (Коробки для листівок): generator for 3D-printable modular storage boxes that lock together with a T-rail/T-slot and a snap-click flap. Runs in the browser; an agent can drive it over MCP.",
+  "license": "MIT",
+  "author": "Volodymyr Lytvynchyk",
+  "homepage": "https://postcard-boxes.haydamaka.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olya-haydamaka/postcard-boxes.git"
+  },
+  "bugs": "https://github.com/olya-haydamaka/postcard-boxes/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "vite --config apps/web/vite.config.ts",
+    "build": "vite build --config apps/web/vite.config.ts",
+    "serve": "wrangler dev --port 8788 --ip 127.0.0.1",
+    "lint": "eslint .",
+    "typecheck": "node scripts/typecheck.mjs",
+    "test": "vitest run",
+    "e2e": "npm run build && playwright test",
+    "screenshots": "npm run build && playwright test --config playwright.screenshots.config.ts",
+    "check": "npm run lint && npm run typecheck && npm run test",
+    "mcp": "node packages/mcp/src/bin.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.64.1",
+    "@types/node": "22.20.5",
+    "eslint": "10.17.0",
+    "globals": "17.13.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vite": "8.4.5",
+    "vitest": "5.0.5",
+    "wrangler": "4.176.2"
+  }
+}

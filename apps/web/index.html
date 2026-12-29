@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- In Ukrainian, the default language; the app re-titles the page when the reader picks another. -->
+    <title>Коробки для листівок · Модульна система коробок для листівок</title>
+    <!-- Linked, not imported from the script: the page never paints unstyled, in development either. -->
+    <link rel="stylesheet" href="./src/styles/index.css" />
+    <meta
+      name="description"
+      content="Сплануйте набір коробок для листівок і конвертів, що тримаються одна одної: розмір шухляди — і коробки самі стають на свої місця. Файли STL для 3D-друку, без підтримок."
+    />
+    <link rel="canonical" href="https://postcard-boxes.haydamaka.com/" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <!-- Link previews (Telegram, Facebook, X…). Crawlers don't run scripts or resolve relative URLs. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Оля Гайдамака" />
+    <meta property="og:title" content="Коробки для листівок" />
+    <meta
+      property="og:description"
+      content="Сплануйте набір коробок для листівок і конвертів, що тримаються одна одної: розмір шухляди — і коробки самі стають на свої місця. Файли STL для 3D-друку, без підтримок."
+    />
+    <meta property="og:url" content="https://postcard-boxes.haydamaka.com/" />
+    <meta property="og:image" content="https://postcard-boxes.haydamaka.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="П’ять коробок, зчеплених у набір: у чотирьох стоять листівки, п’ята, більша, — для конвертів" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header id="hdr" data-screen-label="Header"></header>
+    <div id="root">
+      <main id="main"><section id="stage" data-screen-label="Plan builder"></section><aside id="panel" data-screen-label="Panel"></aside></main>
+    </div>
+    <div id="modal" hidden></div>
+    <div id="toast" role="status"></div>
+    <input id="file" type="file" accept=".json,application/json" hidden />
+    <noscript>
+      <div class="failed" lang="uk">
+        <h1>Коробки для листівок</h1>
+        <p>Ця сторінка потребує JavaScript: план і файли для друку будує сам браузер, без сервера. Увімкніть його й перезавантажте сторінку.</p>
+        <p lang="en">Postcard boxes needs JavaScript: your browser itself draws the plan and builds the print files. Turn it on and reload the page.</p>
+      </div>
+    </noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

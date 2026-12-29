@@ -1,0 +1,1402 @@
+{
+ "options_518x455": [
+  {
+   "envelope_columns": 0,
+   "postcard_columns": 4,
+   "units": 8,
+   "used_w": 463.89,
+   "used_d": 443.05,
+   "spare_w": 54.11,
+   "spare_d": 11.95,
+   "envelope_boxes": 0,
+   "adapters": 0,
+   "postcard_boxes": 32,
+   "coverage": 0.872
+  },
+  {
+   "envelope_columns": 1,
+   "postcard_columns": 3,
+   "units": 8,
+   "used_w": 478.69,
+   "used_d": 443.05,
+   "spare_w": 39.31,
+   "spare_d": 11.95,
+   "envelope_boxes": 4,
+   "adapters": 0,
+   "postcard_boxes": 24,
+   "coverage": 0.9
+  },
+  {
+   "envelope_columns": 2,
+   "postcard_columns": 2,
+   "units": 8,
+   "used_w": 493.49,
+   "used_d": 443.05,
+   "spare_w": 24.51,
+   "spare_d": 11.95,
+   "envelope_boxes": 8,
+   "adapters": 0,
+   "postcard_boxes": 16,
+   "coverage": 0.928
+  },
+  {
+   "envelope_columns": 3,
+   "postcard_columns": 1,
+   "units": 8,
+   "used_w": 508.29,
+   "used_d": 443.05,
+   "spare_w": 9.71,
+   "spare_d": 11.95,
+   "envelope_boxes": 12,
+   "adapters": 0,
+   "postcard_boxes": 8,
+   "coverage": 0.955
+  }
+ ],
+ "518x455": {
+  "plan": {
+   "drawer": [
+    518,
+    455
+   ],
+   "units": 8,
+   "used": [
+    513.48,
+    443.05
+   ],
+   "spare": [
+    4.52,
+    11.95
+   ],
+   "columns": [
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119"
+     ],
+     "x": 0.0,
+     "w": 128.32
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 131.59,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 248.38,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 365.17,
+     "w": 113.52
+    },
+    {
+     "kind": "tray",
+     "boxes": [
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_2u"
+     ],
+     "x": 481.96,
+     "w": 31.52
+    }
+   ],
+   "cells": [
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "EN",
+     "variant": "05_corner_NE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 111.58,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 223.16,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 334.74,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ES",
+     "variant": "06_corner_NW",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 390.53,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 390.53,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 390.53,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 0.0,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 111.58,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 223.16,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 334.74,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    }
+   ]
+  },
+  "bom": [
+   {
+    "box": "envelope_119",
+    "variant": "05_corner_NE",
+    "turned_180": false,
+    "qty": 1,
+    "file": "envelope_119_05_corner_NE.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "06_corner_NW",
+    "turned_180": true,
+    "qty": 1,
+    "file": "envelope_119_06_corner_NW.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "08_edge_NSE",
+    "turned_180": false,
+    "qty": 2,
+    "file": "envelope_119_08_edge_NSE.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "07_edge_EWN",
+    "turned_180": false,
+    "qty": 3,
+    "file": "postcard_a6_07_edge_EWN.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "07_edge_EWN",
+    "turned_180": true,
+    "qty": 3,
+    "file": "postcard_a6_07_edge_EWN.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "09_interior",
+    "turned_180": false,
+    "qty": 18,
+    "file": "postcard_a6_09_interior.stl"
+   },
+   {
+    "box": "utility_tray_29_2u",
+    "variant": "01_row_end",
+    "turned_180": true,
+    "qty": 4,
+    "file": "utility_tray_29_2u_01_row_end.stl"
+   }
+  ],
+  "check": {
+   "boxes": 32,
+   "joints": 56,
+   "collisions": [],
+   "unlocked": [],
+   "loose_contacts": [
+    [
+     28,
+     29
+    ],
+    [
+     29,
+     30
+    ],
+    [
+     30,
+     31
+    ]
+   ],
+   "footprint": [
+    513.48,
+    443.05
+   ],
+   "bare_walls": [
+    513.48,
+    443.05
+   ],
+   "outer_protrusion": [
+    0.0,
+    0.0
+   ]
+  },
+  "tray": {
+   "inner_w": 29.0,
+   "name": "utility_tray_29_2u"
+  },
+  "masses": {
+   "envelope_119/05_corner_NE": 108.91107886040739,
+   "envelope_119/08_edge_NSE": 112.66311733311629,
+   "envelope_119/06_corner_NW": 108.911114114022,
+   "postcard_a6/07_edge_EWN": 85.59932077929905,
+   "postcard_a6/09_interior": 89.3513562885895,
+   "utility_tray_29_2u/01_row_end": 57.271509930059814
+  }
+ },
+ "518x400": {
+  "plan": {
+   "drawer": [
+    518,
+    400
+   ],
+   "units": 7,
+   "used": [
+    513.48,
+    387.26
+   ],
+   "spare": [
+    4.52,
+    12.74
+   ],
+   "columns": [
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119_1u"
+     ],
+     "x": 0.0,
+     "w": 128.32
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 131.59,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 248.38,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 365.17,
+     "w": 113.52
+    },
+    {
+     "kind": "tray",
+     "boxes": [
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_1u"
+     ],
+     "x": 481.96,
+     "w": 31.52
+    }
+   ],
+   "cells": [
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "EN",
+     "variant": "05_corner_NE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 111.58,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 223.16,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119_1u",
+     "x": 0.0,
+     "y": 334.74,
+     "w": 128.32,
+     "d": 52.52,
+     "need": "ES",
+     "variant": "06_corner_NW",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 131.59,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 248.38,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 365.17,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 0.0,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 111.58,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_2u",
+     "x": 481.96,
+     "y": 223.16,
+     "w": 31.52,
+     "d": 108.31,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    },
+    {
+     "box": "utility_tray_29_1u",
+     "x": 481.96,
+     "y": 334.74,
+     "w": 31.52,
+     "d": 52.52,
+     "need": "W",
+     "variant": "01_row_end",
+     "turned_180": true
+    }
+   ]
+  },
+  "bom": [
+   {
+    "box": "envelope_119",
+    "variant": "05_corner_NE",
+    "turned_180": false,
+    "qty": 1,
+    "file": "envelope_119_05_corner_NE.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "08_edge_NSE",
+    "turned_180": false,
+    "qty": 2,
+    "file": "envelope_119_08_edge_NSE.stl"
+   },
+   {
+    "box": "envelope_119_1u",
+    "variant": "06_corner_NW",
+    "turned_180": true,
+    "qty": 1,
+    "file": "envelope_119_1u_06_corner_NW.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "07_edge_EWN",
+    "turned_180": false,
+    "qty": 3,
+    "file": "postcard_a6_07_edge_EWN.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "07_edge_EWN",
+    "turned_180": true,
+    "qty": 3,
+    "file": "postcard_a6_07_edge_EWN.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "09_interior",
+    "turned_180": false,
+    "qty": 15,
+    "file": "postcard_a6_09_interior.stl"
+   },
+   {
+    "box": "utility_tray_29_1u",
+    "variant": "01_row_end",
+    "turned_180": true,
+    "qty": 1,
+    "file": "utility_tray_29_1u_01_row_end.stl"
+   },
+   {
+    "box": "utility_tray_29_2u",
+    "variant": "01_row_end",
+    "turned_180": true,
+    "qty": 3,
+    "file": "utility_tray_29_2u_01_row_end.stl"
+   }
+  ],
+  "check": {
+   "boxes": 29,
+   "joints": 49,
+   "collisions": [],
+   "unlocked": [],
+   "loose_contacts": [
+    [
+     25,
+     26
+    ],
+    [
+     26,
+     27
+    ],
+    [
+     27,
+     28
+    ]
+   ],
+   "footprint": [
+    513.48,
+    387.26
+   ],
+   "bare_walls": [
+    513.48,
+    387.26
+   ],
+   "outer_protrusion": [
+    0.0,
+    0.0
+   ]
+  },
+  "tray": {
+   "inner_w": 29.0,
+   "name": "utility_tray_29_2u"
+  },
+  "masses": {
+   "envelope_119/05_corner_NE": 108.91107886040739,
+   "envelope_119/08_edge_NSE": 112.66311733311629,
+   "envelope_119_1u/06_corner_NW": 75.8581643439559,
+   "postcard_a6/07_edge_EWN": 85.59932077929905,
+   "postcard_a6/09_interior": 89.3513562885895,
+   "utility_tray_29_2u/01_row_end": 57.271509930059814,
+   "utility_tray_29_1u/01_row_end": 32.4488556919744
+  }
+ },
+ "518x455_3env": {
+  "plan": {
+   "drawer": [
+    518,
+    455
+   ],
+   "units": 8,
+   "used": [
+    508.29,
+    443.05
+   ],
+   "spare": [
+    9.71,
+    11.95
+   ],
+   "columns": [
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119"
+     ],
+     "x": 0.0,
+     "w": 128.32
+    },
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119"
+     ],
+     "x": 131.59,
+     "w": 128.32
+    },
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119"
+     ],
+     "x": 263.18,
+     "w": 128.32
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 394.77,
+     "w": 113.52
+    }
+   ],
+   "cells": [
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "EN",
+     "variant": "05_corner_NE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 111.58,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 223.16,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENS",
+     "variant": "08_edge_NSE",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 0.0,
+     "y": 334.74,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ES",
+     "variant": "06_corner_NW",
+     "turned_180": true
+    },
+    {
+     "box": "envelope_119",
+     "x": 131.59,
+     "y": 0.0,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 131.59,
+     "y": 111.58,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 131.59,
+     "y": 223.16,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 131.59,
+     "y": 334.74,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "envelope_119",
+     "x": 263.18,
+     "y": 0.0,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENW",
+     "variant": "07_edge_EWN",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 263.18,
+     "y": 111.58,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 263.18,
+     "y": 223.16,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ENSW",
+     "variant": "09_interior",
+     "turned_180": false
+    },
+    {
+     "box": "envelope_119",
+     "x": 263.18,
+     "y": 334.74,
+     "w": 128.32,
+     "d": 108.31,
+     "need": "ESW",
+     "variant": "07_edge_EWN",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 0.0,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NW",
+     "variant": "06_corner_NW",
+     "turned_180": false
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 55.79,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 111.58,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 167.37,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 223.16,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 278.95,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 334.74,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "NSW",
+     "variant": "08_edge_NSE",
+     "turned_180": true
+    },
+    {
+     "box": "postcard_a6",
+     "x": 394.77,
+     "y": 390.53,
+     "w": 113.52,
+     "d": 52.52,
+     "need": "SW",
+     "variant": "05_corner_NE",
+     "turned_180": true
+    }
+   ]
+  },
+  "bom": [
+   {
+    "box": "envelope_119",
+    "variant": "05_corner_NE",
+    "turned_180": false,
+    "qty": 1,
+    "file": "envelope_119_05_corner_NE.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "06_corner_NW",
+    "turned_180": true,
+    "qty": 1,
+    "file": "envelope_119_06_corner_NW.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "07_edge_EWN",
+    "turned_180": false,
+    "qty": 2,
+    "file": "envelope_119_07_edge_EWN.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "07_edge_EWN",
+    "turned_180": true,
+    "qty": 2,
+    "file": "envelope_119_07_edge_EWN.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "08_edge_NSE",
+    "turned_180": false,
+    "qty": 2,
+    "file": "envelope_119_08_edge_NSE.stl"
+   },
+   {
+    "box": "envelope_119",
+    "variant": "09_interior",
+    "turned_180": false,
+    "qty": 4,
+    "file": "envelope_119_09_interior.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "05_corner_NE",
+    "turned_180": true,
+    "qty": 1,
+    "file": "postcard_a6_05_corner_NE.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "06_corner_NW",
+    "turned_180": false,
+    "qty": 1,
+    "file": "postcard_a6_06_corner_NW.stl"
+   },
+   {
+    "box": "postcard_a6",
+    "variant": "08_edge_NSE",
+    "turned_180": true,
+    "qty": 6,
+    "file": "postcard_a6_08_edge_NSE.stl"
+   }
+  ],
+  "check": {
+   "boxes": 20,
+   "joints": 32,
+   "collisions": [],
+   "unlocked": [],
+   "loose_contacts": [],
+   "footprint": [
+    508.29,
+    443.05
+   ],
+   "bare_walls": [
+    508.29,
+    443.05
+   ],
+   "outer_protrusion": [
+    0.0,
+    0.0
+   ]
+  },
+  "tray": null,
+  "masses": {
+   "envelope_119/05_corner_NE": 108.91107886040739,
+   "envelope_119/08_edge_NSE": 112.66311733311629,
+   "envelope_119/06_corner_NW": 108.911114114022,
+   "envelope_119/07_edge_EWN": 116.41515751523995,
+   "envelope_119/09_interior": 120.16719598794904,
+   "postcard_a6/06_corner_NW": 81.84727611013874,
+   "postcard_a6/08_edge_NSE": 85.59931864055707,
+   "postcard_a6/05_corner_NE": 81.84728313126666
+  }
+ },
+ "518x455_4env_error": "4 envelope column(s) need 523.09 mm of the 518 mm width"
+}

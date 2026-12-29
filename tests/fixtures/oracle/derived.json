@@ -1,0 +1,297 @@
+{
+ "derived": {
+  "T": 1.26,
+  "G": 3.27,
+  "stem": 1.76,
+  "top": 3.02,
+  "iw": 8.5,
+  "lipGap": 1.76,
+  "bumpH": 2.035,
+  "h0": 2.2350000000000003,
+  "delta": 1.5000000000000007,
+  "flapRootH": 24.67,
+  "zL": 15.535,
+  "zH": 17.035,
+  "flapTop": 29.00137084989848,
+  "minConnectorWall": 45.24,
+  "minHeight": 35.00137084989848
+ },
+ "presets": {
+  "postcard_a6": {
+   "inner_w": 111.0,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 1,
+   "separators": 1,
+   "wall_w": 113.52,
+   "unit_d": 52.52,
+   "wall_d": 52.52,
+   "inner_d": 50.0,
+   "lockable_sides": "NSEW",
+   "separator_ys": [
+    26.26
+   ],
+   "compartment_depth": 24.58,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  },
+  "postcard_a6_open": {
+   "inner_w": 111.0,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 1,
+   "separators": 0,
+   "wall_w": 113.52,
+   "unit_d": 52.52,
+   "wall_d": 52.52,
+   "inner_d": 50.0,
+   "lockable_sides": "NSEW",
+   "separator_ys": [],
+   "compartment_depth": 50.0,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  },
+  "postcard_a6_triple": {
+   "inner_w": 111.0,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 1,
+   "separators": 2,
+   "wall_w": 113.52,
+   "unit_d": 52.52,
+   "wall_d": 52.52,
+   "inner_d": 50.0,
+   "lockable_sides": "NSEW",
+   "separator_ys": [
+    17.92666666666667,
+    34.593333333333334
+   ],
+   "compartment_depth": 15.826666666666668,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  },
+  "envelope_119": {
+   "inner_w": 125.8,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 2,
+   "separators": 0,
+   "wall_w": 128.32,
+   "unit_d": 52.52,
+   "wall_d": 108.31,
+   "inner_d": 105.79,
+   "lockable_sides": "NSEW",
+   "separator_ys": [],
+   "compartment_depth": 105.79,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  },
+  "envelope_119_1u": {
+   "inner_w": 125.8,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 1,
+   "separators": 0,
+   "wall_w": 128.32,
+   "unit_d": 52.52,
+   "wall_d": 52.52,
+   "inner_d": 50.0,
+   "lockable_sides": "NSEW",
+   "separator_ys": [],
+   "compartment_depth": 50.0,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  },
+  "utility_tray_29_2u": {
+   "inner_w": 29.0,
+   "height": 104.19999999999999,
+   "inner_d_unit": 50.0,
+   "depth_units": 2,
+   "separators": 0,
+   "wall_w": 31.52,
+   "unit_d": 52.52,
+   "wall_d": 108.31,
+   "inner_d": 105.79,
+   "lockable_sides": "EW",
+   "separator_ys": [],
+   "compartment_depth": 105.79,
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      31.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      31.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ]
+   },
+   "issues": []
+  }
+ },
+ "invalid": {
+  "too_low": [
+   "height 30.0 < 35.0: no wall left above the click flap",
+   "height must exceed sep_tie_z for the separator ties"
+  ],
+  "shallow_compartments": [
+   "compartments only 6.5 mm deep (< 10 mm)"
+  ]
+ }
+}

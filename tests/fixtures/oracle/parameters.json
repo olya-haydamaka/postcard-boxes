@@ -1,0 +1,522 @@
+{
+ "rules": {
+  "line": 0.42,
+  "wall_loops": 3,
+  "floor": 1.2,
+  "corner_r": 3.0,
+  "clr": 0.25,
+  "head_w": 8.0,
+  "tip_flat": 0.4,
+  "play_v": 0.3,
+  "bump_w": 3.0,
+  "bump_dx": 2.8,
+  "overlap": 0.8,
+  "slit_w": 0.8,
+  "margin": 0.8,
+  "flap_z0": 3.2,
+  "flap_len": 10.0,
+  "sep_t": 0.84,
+  "sep_end_gap": 2.0,
+  "sep_tie_z": 36.0
+ },
+ "derived": {
+  "T_wall_thickness": 1.26,
+  "G_gap_skin_to_skin": 3.27,
+  "stem": 1.76,
+  "top_slot_protrusion": 3.02,
+  "iw_slot_inner_width": 8.5,
+  "lip_gap": 1.76,
+  "bump_height_PB": 2.035,
+  "bump_half_base_H0": 2.2350000000000003,
+  "delta_H_over_L_bump": 1.5000000000000007,
+  "flap_dims_root_height_zL_zH": [
+   24.67,
+   15.535,
+   17.035
+  ],
+  "flap_top_z": 29.00137084989848,
+  "min_height_untested": 35.00137084989848,
+  "min_connector_wall_geometric_estimate": 45.24
+ },
+ "presets": {
+  "postcard_a6": {
+   "inner_w": 111.0,
+   "outer_w": 113.52,
+   "outer_d": 52.52,
+   "inner_d": 50.0,
+   "height": 104.19999999999999,
+   "lockable_sides": "NSEW",
+   "depth_units": 1,
+   "separators": 1,
+   "separator": true,
+   "compartment_depth_min": 24.58,
+   "separator_ys": [
+    26.26
+   ],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   }
+  },
+  "postcard_a6_open": {
+   "inner_w": 111.0,
+   "outer_w": 113.52,
+   "outer_d": 52.52,
+   "inner_d": 50.0,
+   "height": 104.19999999999999,
+   "lockable_sides": "NSEW",
+   "depth_units": 1,
+   "separators": 0,
+   "separator": false,
+   "compartment_depth_min": 50.0,
+   "separator_ys": [],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   }
+  },
+  "postcard_a6_triple": {
+   "inner_w": 111.0,
+   "outer_w": 113.52,
+   "outer_d": 52.52,
+   "inner_d": 50.0,
+   "height": 104.19999999999999,
+   "lockable_sides": "NSEW",
+   "depth_units": 1,
+   "separators": 2,
+   "separator": true,
+   "compartment_depth_min": 15.827,
+   "separator_ys": [
+    17.927,
+    34.593
+   ],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      113.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   }
+  },
+  "envelope_119": {
+   "inner_w": 125.8,
+   "outer_w": 128.32,
+   "outer_d": 108.31,
+   "inner_d": 105.79,
+   "height": 104.19999999999999,
+   "lockable_sides": "NSEW",
+   "depth_units": 2,
+   "separators": 0,
+   "separator": false,
+   "compartment_depth_min": 105.79,
+   "separator_ys": [],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ]
+   }
+  },
+  "envelope_119_1u": {
+   "inner_w": 125.8,
+   "outer_w": 128.32,
+   "outer_d": 52.52,
+   "inner_d": 50.0,
+   "height": 104.19999999999999,
+   "lockable_sides": "NSEW",
+   "depth_units": 1,
+   "separators": 0,
+   "separator": false,
+   "compartment_depth_min": 50.0,
+   "separator_ys": [],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      128.32
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ]
+    ]
+   }
+  },
+  "utility_tray_29_2u": {
+   "inner_w": 29.0,
+   "outer_w": 31.52,
+   "outer_d": 108.31,
+   "inner_d": 105.79,
+   "height": 104.19999999999999,
+   "lockable_sides": "EW",
+   "depth_units": 2,
+   "separators": 0,
+   "separator": false,
+   "compartment_depth_min": 105.79,
+   "separator_ys": [],
+   "connector_sets": {
+    "front": [
+     [
+      0.0,
+      31.52
+     ]
+    ],
+    "back": [
+     [
+      0.0,
+      31.52
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ],
+    "left": [
+     [
+      0.0,
+      52.52
+     ],
+     [
+      55.790000000000006,
+      52.52
+     ]
+    ]
+   }
+  }
+ },
+ "accessories": {
+  "plate_rules": {
+   "ledge_t": 2.4,
+   "ledge_bear": 10.0,
+   "cavity": 2.0,
+   "rail_h": 70.0,
+   "hole_d": 4.4,
+   "csk_d": 8.4,
+   "boss_r": 6.0,
+   "screw_top_inset": 14.0,
+   "screw_low_z": 12.0,
+   "feature_clear": 1.0,
+   "cap_h": 6.0,
+   "lip_depth": 16.0,
+   "lip_tip": 6.0,
+   "lip_width": 100.0
+  },
+  "derived": {
+   "plate_thickness": 4.52,
+   "plate_extra_depth_behind_box_skin": 7.789999999999999,
+   "ledge_reach_in_front_of_plate_skin": 13.27,
+   "box_floor_z_on_ledge": 2.4,
+   "wall_plate_height": 72.4,
+   "screws_postcard_113_52": [
+    [
+     14.19,
+     58.400000000000006
+    ],
+    [
+     42.57,
+     58.400000000000006
+    ],
+    [
+     70.95,
+     58.400000000000006
+    ],
+    [
+     99.33,
+     58.400000000000006
+    ],
+    [
+     42.57,
+     14.4
+    ],
+    [
+     70.95,
+     14.4
+    ]
+   ],
+   "screws_envelope_128_32": [
+    [
+     16.04,
+     58.400000000000006
+    ],
+    [
+     48.12,
+     58.400000000000006
+    ],
+    [
+     80.19999999999999,
+     58.400000000000006
+    ],
+    [
+     112.28,
+     58.400000000000006
+    ],
+    [
+     48.12,
+     14.4
+    ],
+    [
+     80.19999999999999,
+     14.4
+    ]
+   ],
+   "joint_hold_estimate_N_unverified": [
+    17.6,
+    25.6
+   ]
+  }
+ },
+ "drawer": {
+  "defaults": {
+   "slack_w": 4.5,
+   "slack_d": 3.0,
+   "min_tray_inner_w": 15.0,
+   "tray_inner_w_rounding": 0.5
+  },
+  "example_518x455": {
+   "units": 8,
+   "used": [
+    513.48,
+    443.05
+   ],
+   "spare": [
+    4.52,
+    11.95
+   ],
+   "columns": [
+    {
+     "kind": "envelope",
+     "boxes": [
+      "envelope_119",
+      "envelope_119",
+      "envelope_119",
+      "envelope_119"
+     ],
+     "x": 0.0,
+     "w": 128.32
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 131.59,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 248.38,
+     "w": 113.52
+    },
+    {
+     "kind": "postcard",
+     "boxes": [
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6",
+      "postcard_a6"
+     ],
+     "x": 365.17,
+     "w": 113.52
+    },
+    {
+     "kind": "tray",
+     "boxes": [
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_2u",
+      "utility_tray_29_2u"
+     ],
+     "x": 481.96,
+     "w": 31.52
+    }
+   ],
+   "options": [
+    {
+     "envelope_columns": 0,
+     "postcard_columns": 4,
+     "units": 8,
+     "used_w": 463.89,
+     "used_d": 443.05,
+     "spare_w": 54.11,
+     "spare_d": 11.95,
+     "envelope_boxes": 0,
+     "adapters": 0,
+     "postcard_boxes": 32,
+     "coverage": 0.872
+    },
+    {
+     "envelope_columns": 1,
+     "postcard_columns": 3,
+     "units": 8,
+     "used_w": 478.69,
+     "used_d": 443.05,
+     "spare_w": 39.31,
+     "spare_d": 11.95,
+     "envelope_boxes": 4,
+     "adapters": 0,
+     "postcard_boxes": 24,
+     "coverage": 0.9
+    },
+    {
+     "envelope_columns": 2,
+     "postcard_columns": 2,
+     "units": 8,
+     "used_w": 493.49,
+     "used_d": 443.05,
+     "spare_w": 24.51,
+     "spare_d": 11.95,
+     "envelope_boxes": 8,
+     "adapters": 0,
+     "postcard_boxes": 16,
+     "coverage": 0.928
+    },
+    {
+     "envelope_columns": 3,
+     "postcard_columns": 1,
+     "units": 8,
+     "used_w": 508.29,
+     "used_d": 443.05,
+     "spare_w": 9.71,
+     "spare_d": 11.95,
+     "envelope_boxes": 12,
+     "adapters": 0,
+     "postcard_boxes": 8,
+     "coverage": 0.955
+    }
+   ]
+  }
+ },
+ "notes": "lengths in mm; connector_sets = (offset, length) along u; u runs CLOCKWISE around the box in the top view (= left->right when looking at the wall from INSIDE the box); rail at off+L/4, slot at off+3L/4, flap centre at off+L/2. Plate-local frame: x = u, y = v (outward, towards the boxes), z up; see docs/03_geometry_spec.md section 9."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@boxes/mcp",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MCP server: every command and query of the app as a tool (stdio), headless export of the print files, and a live session that serves the app on 127.0.0.1 so a person and an agent work on one project.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "postcard-boxes-mcp": "./src/bin.ts"
+  },
+  "dependencies": {
+    "@boxes/commands": "*",
+    "@boxes/core": "*",
+    "@boxes/geometry": "*",
+    "@boxes/kinds": "*",
+    "@modelcontextprotocol/sdk": "1.32.3"
+  }
+}

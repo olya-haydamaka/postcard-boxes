@@ -1,0 +1,1142 @@
+{
+ "models/v4_additions/accessories/carry_yoke_2u.stl": {
+  "watertight": true,
+  "volume_mm3": 63928.3,
+  "mass_g_petg": 81.2,
+  "min": [
+   0,
+   -20.52,
+   0
+  ],
+  "max": [
+   108.31,
+   13.27,
+   100.4
+  ],
+  "extents": [
+   108.31,
+   33.79,
+   100.4
+  ]
+ },
+ "models/v4_additions/accessories/carry_yoke_3u.stl": {
+  "watertight": true,
+  "volume_mm3": 85044.8,
+  "mass_g_petg": 108,
+  "min": [
+   0,
+   -20.52,
+   0
+  ],
+  "max": [
+   164.1,
+   13.27,
+   100.4
+  ],
+  "extents": [
+   164.1,
+   33.79,
+   100.4
+  ]
+ },
+ "models/v4_additions/accessories/wall_plate_envelope_119.stl": {
+  "watertight": true,
+  "volume_mm3": 31200.3,
+  "mass_g_petg": 39.6,
+  "min": [
+   0,
+   -4.52,
+   0
+  ],
+  "max": [
+   128.32,
+   13.27,
+   72.4
+  ],
+  "extents": [
+   128.32,
+   17.79,
+   72.4
+  ]
+ },
+ "models/v4_additions/accessories/wall_plate_postcard_a6.stl": {
+  "watertight": true,
+  "volume_mm3": 27957.7,
+  "mass_g_petg": 35.5,
+  "min": [
+   0,
+   -4.52,
+   0
+  ],
+  "max": [
+   113.52,
+   13.27,
+   72.4
+  ],
+  "extents": [
+   113.52,
+   17.79,
+   72.4
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 53822.1,
+  "mass_g_petg": 68.4,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 56776.5,
+  "mass_g_petg": 72.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 59730.8,
+  "mass_g_petg": 75.9,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_03_stack_end.stl": {
+  "watertight": true,
+  "volume_mm3": 56776.5,
+  "mass_g_petg": 72.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_04_stack_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 59730.8,
+  "mass_g_petg": 75.9,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   128.32,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_05_corner_NE.stl": {
+  "watertight": true,
+  "volume_mm3": 59730.8,
+  "mass_g_petg": 75.9,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_06_corner_NW.stl": {
+  "watertight": true,
+  "volume_mm3": 59730.8,
+  "mass_g_petg": 75.9,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_07_edge_EWN.stl": {
+  "watertight": true,
+  "volume_mm3": 62685.2,
+  "mass_g_petg": 79.6,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_08_edge_NSE.stl": {
+  "watertight": true,
+  "volume_mm3": 62685.2,
+  "mass_g_petg": 79.6,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   131.34,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/envelope_adapter_1u/envelope_119_1u_09_interior.stl": {
+  "watertight": true,
+  "volume_mm3": 65639.5,
+  "mass_g_petg": 83.4,
+  "min": [
+   -3.02,
+   -3.02,
+   0
+  ],
+  "max": [
+   131.34,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 49047.8,
+  "mass_g_petg": 62.3,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 52002.2,
+  "mass_g_petg": 66,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 54956.5,
+  "mass_g_petg": 69.8,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_03_stack_end.stl": {
+  "watertight": true,
+  "volume_mm3": 52002.2,
+  "mass_g_petg": 66,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_04_stack_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 54956.5,
+  "mass_g_petg": 69.8,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_05_corner_NE.stl": {
+  "watertight": true,
+  "volume_mm3": 54956.5,
+  "mass_g_petg": 69.8,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_06_corner_NW.stl": {
+  "watertight": true,
+  "volume_mm3": 54956.5,
+  "mass_g_petg": 69.8,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_07_edge_EWN.stl": {
+  "watertight": true,
+  "volume_mm3": 57910.9,
+  "mass_g_petg": 73.5,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_08_edge_NSE.stl": {
+  "watertight": true,
+  "volume_mm3": 57910.9,
+  "mass_g_petg": 73.5,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_open_no_separator/postcard_a6_open_09_interior.stl": {
+  "watertight": true,
+  "volume_mm3": 60865.2,
+  "mass_g_petg": 77.3,
+  "min": [
+   -3.02,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 68028.1,
+  "mass_g_petg": 86.4,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 70982.5,
+  "mass_g_petg": 90.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 73936.8,
+  "mass_g_petg": 93.9,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_03_stack_end.stl": {
+  "watertight": true,
+  "volume_mm3": 70982.5,
+  "mass_g_petg": 90.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_04_stack_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 73936.8,
+  "mass_g_petg": 93.9,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_05_corner_NE.stl": {
+  "watertight": true,
+  "volume_mm3": 73936.8,
+  "mass_g_petg": 93.9,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_06_corner_NW.stl": {
+  "watertight": true,
+  "volume_mm3": 73936.8,
+  "mass_g_petg": 93.9,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_07_edge_EWN.stl": {
+  "watertight": true,
+  "volume_mm3": 76891.2,
+  "mass_g_petg": 97.7,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_08_edge_NSE.stl": {
+  "watertight": true,
+  "volume_mm3": 76891.2,
+  "mass_g_petg": 97.7,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/postcard_triple_2_separators/postcard_a6_triple_09_interior.stl": {
+  "watertight": true,
+  "volume_mm3": 79845.6,
+  "mass_g_petg": 101.4,
+  "min": [
+   -3.02,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_additions/utility_tray_29_2u/utility_tray_29_2u_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 39187,
+  "mass_g_petg": 49.8,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   31.52,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   31.52,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_additions/utility_tray_29_2u/utility_tray_29_2u_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 45095.7,
+  "mass_g_petg": 57.3,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   34.54,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   34.54,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_additions/utility_tray_29_2u/utility_tray_29_2u_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 51004.4,
+  "mass_g_petg": 64.8,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   34.54,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   37.56,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 76893.7,
+  "mass_g_petg": 97.7,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 82802.4,
+  "mass_g_petg": 105.2,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 88711.1,
+  "mass_g_petg": 112.7,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   108.31,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   108.31,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_03_stack_end.stl": {
+  "watertight": true,
+  "volume_mm3": 79848.1,
+  "mass_g_petg": 101.4,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   111.33,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_04_stack_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 82802.4,
+  "mass_g_petg": 105.2,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   128.32,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   128.32,
+   114.35,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_05_corner_NE.stl": {
+  "watertight": true,
+  "volume_mm3": 85756.8,
+  "mass_g_petg": 108.9,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   111.33,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_06_corner_NW.stl": {
+  "watertight": true,
+  "volume_mm3": 85756.8,
+  "mass_g_petg": 108.9,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   128.32,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   111.33,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_07_edge_EWN.stl": {
+  "watertight": true,
+  "volume_mm3": 91665.5,
+  "mass_g_petg": 116.4,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   131.34,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   111.33,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_08_edge_NSE.stl": {
+  "watertight": true,
+  "volume_mm3": 88711.1,
+  "mass_g_petg": 112.7,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   131.34,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   131.34,
+   114.35,
+   104.2
+  ]
+ },
+ "models/v4_envelope/postcard_box_v4_solid_env_09_interior.stl": {
+  "watertight": true,
+  "volume_mm3": 94619.8,
+  "mass_g_petg": 120.2,
+  "min": [
+   -3.02,
+   -3.02,
+   0
+  ],
+  "max": [
+   131.34,
+   111.33,
+   104.2
+  ],
+  "extents": [
+   134.36,
+   114.35,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_00_single.stl": {
+  "watertight": true,
+  "volume_mm3": 58537.9,
+  "mass_g_petg": 74.3,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_01_row_end.stl": {
+  "watertight": true,
+  "volume_mm3": 61492.3,
+  "mass_g_petg": 78.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_02_row_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 64446.7,
+  "mass_g_petg": 81.8,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   52.52,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   52.52,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_03_stack_end.stl": {
+  "watertight": true,
+  "volume_mm3": 61492.3,
+  "mass_g_petg": 78.1,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_04_stack_middle.stl": {
+  "watertight": true,
+  "volume_mm3": 64446.7,
+  "mass_g_petg": 81.8,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   113.52,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_05_corner_NE.stl": {
+  "watertight": true,
+  "volume_mm3": 64446.7,
+  "mass_g_petg": 81.8,
+  "min": [
+   0,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_06_corner_NW.stl": {
+  "watertight": true,
+  "volume_mm3": 64446.7,
+  "mass_g_petg": 81.8,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   113.52,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_07_edge_EWN.stl": {
+  "watertight": true,
+  "volume_mm3": 67401,
+  "mass_g_petg": 85.6,
+  "min": [
+   -3.02,
+   0,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   55.54,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_08_edge_NSE.stl": {
+  "watertight": true,
+  "volume_mm3": 67401,
+  "mass_g_petg": 85.6,
+  "min": [
+   0,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   116.54,
+   58.56,
+   104.2
+  ]
+ },
+ "models/v4_solid_separator/postcard_box_v4_solid_09_interior.stl": {
+  "watertight": true,
+  "volume_mm3": 70355.4,
+  "mass_g_petg": 89.4,
+  "min": [
+   -3.02,
+   -3.02,
+   0
+  ],
+  "max": [
+   116.54,
+   55.54,
+   104.2
+  ],
+  "extents": [
+   119.56,
+   58.56,
+   104.2
+  ]
+ }
+}

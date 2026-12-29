@@ -1,0 +1,9 @@
+{
+  // Source only, and no DOM or Node types: anything platform-specific fails to compile here.
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": []
+  },
+  "include": ["src"]
+}

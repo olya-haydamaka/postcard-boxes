@@ -1,0 +1,14 @@
+{
+  "name": "@boxes/kinds",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Built-in plugins: system profiles, part kinds, features, presets and planners.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@boxes/core": "*",
+    "typebox": "1.4.13"
+  }
+}

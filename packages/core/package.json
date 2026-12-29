@@ -1,0 +1,13 @@
+{
+  "name": "@boxes/core",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Pure domain model of the box system: profile and derived rules, faces, connector sets, contacts, variants, layouts, plugin types and the geometry IR. No DOM, no Node, no WASM.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "typebox": "1.4.13"
+  }
+}
