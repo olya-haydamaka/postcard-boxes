@@ -24,7 +24,8 @@ export default defineConfig({
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'], viewport } },
     { name: 'webkit', use: { ...devices['Desktop Safari'], viewport }, grep: /@smoke/ },
-    { name: 'firefox', use: { ...devices['Desktop Firefox'], viewport }, grep: /@smoke/ },
+    // on Linux a headless Firefox has no WebGL, which the 3D view needs: there it opens a window (CI: under xvfb)
+    { name: 'firefox', use: { ...devices['Desktop Firefox'], viewport, headless: process.platform !== 'linux' }, grep: /@smoke/ },
   ],
   webServer: external
     ? undefined

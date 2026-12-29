@@ -151,7 +151,8 @@ npm run build            # apps/web/dist
     from the amendments listed in the test, and each of its undoable steps is an engine command.
 - **End-to-end tests** (Playwright) run against the production build with its real headers, so a CSP violation or
   any console error fails them. `E2E_BASE_URL=http://127.0.0.1:5173 npx playwright test --project=chromium` runs
-  them against the dev server.
+  them against the dev server. On Linux, Firefox needs a screen for WebGL: without one, use
+  `xvfb-run -a npm run e2e`.
 - `PARITY_BASELINE=write npx vitest run tests/parity/boxes.test.ts` re-records the parity ratchet, only for a
   deliberate change.
 - **Changelog:** every commit adds an entry to [`changelog/`](changelog/README.md), saying what changed and why.

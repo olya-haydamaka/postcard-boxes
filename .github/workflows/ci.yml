@@ -37,9 +37,9 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit firefox
 
       # wrangler dev serves apps/web/dist with its _headers, so the CSP is exercised (Chromium in full, WebKit and
-      # Firefox @smoke).
+      # Firefox @smoke). xvfb is the screen Firefox needs for WebGL on Linux.
       - name: Build + end-to-end tests
-        run: npm run e2e
+        run: xvfb-run -a npm run e2e
         env:
           WRANGLER_SEND_METRICS: 'false'
 
