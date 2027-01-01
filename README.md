@@ -65,8 +65,8 @@ with a 0.4 mm nozzle and PETG; with another nozzle or plastic the locks may not 
    the download.
 6. **3D.** The set in the drawer with the real parts, the cards standing in them, and whether the drawer still
    closes.
-7. **Print list.** One row per file, with its count and grams. Download one STL or the ZIP, copy a share link that
-   carries the whole project, save `project.json`, or open one.
+7. **Print list.** One row per file, with its count and grams. Download one STL, the whole set as
+   a 3MF, or the ZIP; copy a share link that carries the whole project, save `project.json`, or open one.
 
 Opening a link never costs you your own plan: Undo brings it back, and nothing is saved until you change something.
 
@@ -77,7 +77,10 @@ The interface is Ukrainian by default, and English. **Про систему** ex
 
 ### The print files
 
-The ZIP holds one STL per part (`postcard_a6_07_edge_EWN.stl`: the type and its lock layout), and with them:
+**The 3MF** is the quickest way into a slicer: one file with every part, and as many copies of it as the set needs.
+Arrange them on the plates and choose your own printer and settings; the file carries none.
+
+**The ZIP** holds one STL per part (`postcard_a6_07_edge_EWN.stl`: the type and its lock layout), and with them:
 - `README.txt`: the print list, the settings and the assembly notes, in your language. The list says how many of each
   file to print, and which boxes stand in the set turned 180°;
 - `plan.svg`: the plan, with each box's name and the number of its file, to see what goes where;
@@ -113,7 +116,7 @@ Then ask, for example, *"cover my 518 × 455 mm drawer with one envelope column 
 | `layout_get`, `bom_get`, `plan_render` | the layout, the print list and an SVG top view |
 | `rules_get` | the rules and derived values |
 | `history_undo` | undo the agent's own last step |
-| `export_files` | the STLs (all, or some), a README with the print list, the plan as a drawing, `bom.csv` and `project.json` |
+| `export_files` | the STLs (all, or some), the same parts as one 3MF, a README with the print list, the plan as a drawing, `bom.csv` and `project.json` |
 | `project_link` | a link that opens the project in the app, for the person to check, change and print |
 
 The agent works headless and hands its result over as a link. The project's history records which steps were the

@@ -1,10 +1,10 @@
-import { COMMAND_BY_NAME, exportPlan, projectLink, trayRules, type DispatchResult, type PlacedBox } from '@boxes/commands';
+import { COMMAND_BY_NAME, exportPlan, projectLink, threeMf, trayRules, zip, type DispatchResult, type PlacedBox, type PrintPart, type ZipEntry } from '@boxes/commands';
 import type { Side } from '@boxes/core';
 import type { Geometry } from '../app/geometry.ts';
 import { issueText } from '../app/issues.ts';
 import type { App } from '../app/state.ts';
 import { exportWords, isLang } from '../i18n/index.ts';
-import { download, zip } from '../io/zip.ts';
+import { download } from '../io/download.ts';
 import type { Figures } from './figures.ts';
 import { drawGhost, drawResize, ghostAt, resizeGhost, type Ghost, type MoveDrag, type NewDrag } from './ghost.ts';
 import { hoverJoints, type ViewBox } from './plan.ts';
@@ -166,29 +166,46 @@ export function wire(c: Ctx): void {
 
   const fileFor = (file: string) => printRows(app, geo).rows.find((r) => r.file === file);
 
-  const startZip = async () => {
+  /** Builds every part of the plan, then saves them as the ZIP or as one 3MF for the slicer. */
+  const startExport = async (what: 'zip' | '3mf') => {
     if (zipState(app).off) return;
     const button = document.activeElement;
     const { rows } = printRows(app, geo);
-    app.view.exporting = { k: 0, n: rows.length };
-    c.render();
+    const progress = (k: number) => {
+      app.view.exporting = { what, k, n: rows.length };
+      c.render();
+    };
+    progress(0);
     try {
       // all from the plan as it is now: it can change while the files are being built
       const { profile } = app.doc;
       const plan = exportPlan(app.doc, app.d, c.version, exportWords(app.t, app.F));
-      const entries: { name: string; data: Uint8Array }[] = [];
-      for (const r of rows) {
-        app.view.exporting = { k: entries.length + 1, n: rows.length };
-        c.render();
-        const res = await geo.build(profile, r.rf.family, r.sides, { stl: true });
-        if (!res.stl) throw new Error(`no STL for ${r.file}`);
-        entries.push({ name: r.file, data: new Uint8Array(res.stl.slice(0)) });
+      const [bedWidth] = app.d.ctx.profile.print.bed;
+      const boxes = app.d.layout.cells.length;
+      if (what === '3mf') {
+        const parts: PrintPart[] = [];
+        for (const r of rows) {
+          progress(parts.length + 1);
+          const { positions, indices } = await geo.build(profile, r.rf.family, r.sides, { mesh: true });
+          if (!positions || !indices) throw new Error(`no mesh for ${r.file}`);
+          parts.push({ name: r.file.replace(/\.stl$/, ''), qty: r.qty, positions, indices });
+        }
+        const file = await threeMf(parts, { title: plan.title, bedWidth });
+        download('postcard-boxes.3mf', new Blob([file as BlobPart], { type: 'model/3mf' }));
+        c.toast(app.t.mfDone(boxes, app.F));
+      } else {
+        const entries: ZipEntry[] = [];
+        for (const r of rows) {
+          progress(entries.length + 1);
+          const res = await geo.build(profile, r.rf.family, r.sides, { stl: true });
+          if (!res.stl) throw new Error(`no STL for ${r.file}`);
+          entries.push({ name: r.file, data: new Uint8Array(res.stl.slice(0)) });
+        }
+        const texts = { 'README.txt': plan.readme, 'plan.svg': plan.planSvg, 'bom.csv': plan.csv, 'project.json': plan.projectJson };
+        for (const [name, data] of Object.entries(texts)) entries.push({ name, data });
+        download('postcard-boxes.zip', new Blob([(await zip(entries)) as BlobPart], { type: 'application/zip' }));
+        c.toast(app.t.zipDone(rows.length, app.F));
       }
-      const enc = new TextEncoder();
-      const texts = { 'README.txt': plan.readme, 'plan.svg': plan.planSvg, 'bom.csv': plan.csv, 'project.json': plan.projectJson };
-      for (const [name, text] of Object.entries(texts)) entries.push({ name, data: enc.encode(text) });
-      download('postcard-boxes.zip', await zip(entries));
-      c.toast(app.t.zipDone(rows.length, app.F));
     } catch (e) {
       console.error(e);
       c.toast(app.t.buildFailed);
@@ -212,7 +229,8 @@ export function wire(c: Ctx): void {
         app.redo();
         break;
       case 'zip':
-        await startZip();
+      case '3mf':
+        await startExport(a);
         break;
       case 'tab':
         app.view.tab = v as typeof app.view.tab;

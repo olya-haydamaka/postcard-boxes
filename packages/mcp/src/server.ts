@@ -57,12 +57,12 @@ export function createServer(opts: ServerOptions = {}): { server: Server; sessio
       name: 'export_files',
       title: 'Export print files',
       description:
-        'Write the print files of the current layout to a folder: one STL per variant file, README.txt (print list, settings, assembly, what is untested), plan.svg (which file goes where), bom.csv, project.json. Give files to write only some STLs (names as in bom_get). Refused while the layout has errors.',
+        'Write the print files of the current layout to a folder: one STL per variant file, postcard-boxes.3mf (the whole set for a slicer, with every copy), README.txt (print list, settings, assembly, what is untested), plan.svg (which file goes where), bom.csv, project.json. Give files to write only some parts (STL names as in bom_get). Refused while the layout has errors.',
       inputSchema: {
         type: 'object',
         properties: {
           dir: { type: 'string', description: 'Folder to write into (created if missing); ~ is the home folder' },
-          files: { type: 'array', items: { type: 'string' }, description: 'Only these STL files (default: all)' },
+          files: { type: 'array', items: { type: 'string' }, description: 'Only these parts, by STL file name (default: all)' },
         },
         required: ['dir'],
       },

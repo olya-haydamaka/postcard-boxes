@@ -21,7 +21,7 @@ for (const [what, url] of [
   ['the script that builds the files', /geometry\.worker[^/]*\.js/],
   ['the geometry kernel', /\.wasm$/],
 ] as const) {
-  test(`${what} doesn't load: ZIP and STL say so, and work once it does`, async ({ page }) => {
+  test(`${what} doesn't load: ZIP, 3MF and STL say so, and work once it does`, async ({ page }) => {
     const net = await refuse(page, url);
     await page.goto('/');
     await page.click('[data-act="fill"]');
@@ -32,6 +32,10 @@ for (const [what, url] of [
     await expect(toast(page)).toHaveText(FAILED);
     await expect(zip(page)).toHaveText('Завантажити ZIP (6)');
     await expect(zip(page)).toBeEnabled();
+    await expect(toast(page)).toBeHidden({ timeout: 15_000 });
+    await page.locator('.pfoot [data-act="3mf"]').click();
+    await expect(toast(page)).toHaveText(FAILED);
+    await expect(page.locator('.pfoot [data-act="3mf"]')).toHaveText('Завантажити 3MF');
     await expect(toast(page)).toBeHidden({ timeout: 15_000 });
     await page.locator('[data-act="stl"]').first().click();
     await expect(toast(page)).toHaveText(FAILED);

@@ -11,6 +11,8 @@ export interface ExportFile {
 }
 
 export interface ExportPlan {
+  /** The project's name and what it holds, as the README's heading says it. */
+  readonly title: string;
   readonly files: readonly ExportFile[];
   readonly readme: string;
   /** Where each file's box stands: the top view, with the number and the family of every box. */
@@ -96,6 +98,7 @@ export function exportPlan(project: Project, d: DerivedProject, version: string,
   ];
   const csv = ['box,variant,turned_180,qty,file', ...d.bom.map((r) => `${r.family},${r.stem},${r.turn === 180 ? 'True' : 'False'},${r.qty},${r.file}`)].join('\n');
   return {
+    title: heading,
     files: [...files.values()],
     readme: `${lines.join('\n')}\n`,
     planSvg: `${renderPlanSvg(d, { title: heading, front: words.front, back: words.back })}\n`,

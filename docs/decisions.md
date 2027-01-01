@@ -99,6 +99,7 @@ Built in the engine, with parity tests, and available to agents. Not offered in 
 | D49 | **The app is design v2** ([`spec.md`](spec.md), [`prototype/`](prototype/)): a plan built by placing boxes, the tabs Plan, 3D and Print list, a panel with Space, Boxes, Check and Print, and the «Про систему» popup. Its palette: the postcard box for two decks and for one, the envelope box, the envelope adapter, and a tray of any size. Custom box types (`family.create`), `postcard_a6_triple` and the accessories (D38) stay in the engine, for agents | Current | O | A focused app; an agent can do more |
 | D53 | **No live tab.** An agent works headless and hands over its result as a share link or a `project.json` | Current | O | The live-session server (`packages/mcp/src/live.ts`) is kept, with its tests, for later |
 | D55 | **Opening a plan never costs the reader's own.** A share link opens over the saved plan: Undo brings that plan back, nothing is saved before the first change, and until then the link stays in the address. `project.json` opens from the print list the same way, but it is saved at once, since it has no address to come back to. A document is checked in full before it opens: its shape, its ids, every box type and the layout they make. If anything fails, nothing changes and the app says so. A saved plan that this version can't read is kept under `haydamaka-boxes-v2-unread` | Current | S | A link is for looking first, and one that is damaged, or made by a newer version, must not cost a plan. Tests: `e2e/links.spec.ts`, `tests/commands.test.ts` |
+| D58 | **The set also downloads as one 3MF**: each part once, under its STL's name, with as many copies as the print list says. Core specification only, no slicer settings, no 180° turns (they matter only in assembly). The copies stand clear of each other in rows as wide as the bed, and the slicer arranges them on its plates. The ZIP stays | Current | O + S | Some slicers don't open a ZIP of STLs, and an STL can't say how many to print. Tests: `tests/threemf.test.ts`, `e2e/app.spec.ts` |
 
 ## Where the app differs from the design prototype
 
@@ -125,9 +126,10 @@ engine is right. Where the prototype is wrong, these win:
 | A15 | Any drawer size above zero is taken, and a tray size out of range moves to the nearest limit without a word | A drawer is 60 – 2000 mm wide and deep and 20 – 1000 mm high, and a tray fits the bed (D51). A size out of range changes nothing, and the app names the limits: «Ширина всередині: від 60 до 2000 мм.» | `pb2-app.js:277, 279` |
 | A16 | Everything always loads | The app says what did not load, start or build, and what to do: the print files, the 3D view, the saved plan, a browser without WebGL or JavaScript | — |
 | A17 | A finger drags whatever it lands on (a tile, the plan, the 3D view), so it can't scroll the page from there; the hints name keys and the wheel | On a touch screen a swipe scrolls. A tap on a tile chooses it, the plan scrolls into view, and each tap on it places one more. A tap on a box chooses it, and only then does the finger move it. The 3D view turns with a sideways swipe. The hints name only what a finger can do | `pb2.css:6, 13, 72`, `pb2-i18n.js:13, 30` |
+| A18 | The set downloads only as a ZIP of STLs | «Завантажити 3MF» / *"Download 3MF"* beside the ZIP in the print list and the panel, with the same reasons for being off, the same progress and the same message when it fails (D58) | `pb2-app.js` |
 
-A1 – A5 and A10 are tested in `tests/placement.test.ts`, on the real engine; A12 – A17 in the browser, in `e2e/`. The
-words of A7, A8 and A11 – A17 are held by `tests/i18n.test.ts`, with the two engine messages the prototype never had:
+A1 – A5 and A10 are tested in `tests/placement.test.ts`, on the real engine; A12 – A18 in the browser, in `e2e/`. The
+words of A7, A8 and A11 – A18 are held by `tests/i18n.test.ts`, with the two engine messages the prototype never had:
 `box.sets.invalid`, «Замки на стінці Пн накладаються або виходять за її межі.» / *"The locks on wall N overlap or run
 past it."*, and `project.tooManyBoxes`, «План вміщує щонайбільше 1000 коробок.» / *"A plan holds at most 1000 boxes."*
 

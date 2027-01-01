@@ -1,10 +1,17 @@
+// Web platform APIs, present in browsers and in Node 22+. Declared here, in module scope, because the engine
+// packages compile without DOM or Node types.
+declare const CompressionStream: new (format: 'deflate-raw') => object;
+declare const Blob: new (parts: readonly Uint8Array[]) => { stream(): { pipeThrough(t: object): unknown } };
+declare const Response: new (body: unknown) => { arrayBuffer(): Promise<ArrayBuffer> };
+declare const TextEncoder: new () => { encode(s: string): Uint8Array };
+
 /**
- * A ZIP archive of a few files, deflated by the browser's own CompressionStream: no dependency, no eval, nothing the
+ * A ZIP archive of a few files, deflated by the platform's own CompressionStream: no dependency, no eval, nothing the
  * CSP forbids. Names are UTF-8 (flag bit 11). Enough for the print files: no ZIP64, every file under 4 GB.
  */
 export interface ZipEntry {
   readonly name: string;
-  readonly data: Uint8Array;
+  readonly data: Uint8Array | string;
 }
 
 const CRC_TABLE = (() => {
@@ -24,7 +31,7 @@ export function crc32(b: Uint8Array): number {
 }
 
 async function deflateRaw(b: Uint8Array): Promise<Uint8Array> {
-  const stream = new Blob([b as BlobPart]).stream().pipeThrough(new CompressionStream('deflate-raw'));
+  const stream = new Blob([b]).stream().pipeThrough(new CompressionStream('deflate-raw'));
   return new Uint8Array(await new Response(stream).arrayBuffer());
 }
 
@@ -35,7 +42,7 @@ function dosTime(d: Date): { time: number; date: number } {
   };
 }
 
-export async function zip(entries: readonly ZipEntry[], when = new Date()): Promise<Blob> {
+export async function zip(entries: readonly ZipEntry[], when = new Date()): Promise<Uint8Array> {
   const enc = new TextEncoder();
   const { time, date } = dosTime(when);
   const parts: Uint8Array[] = [];
@@ -43,8 +50,9 @@ export async function zip(entries: readonly ZipEntry[], when = new Date()): Prom
   let offset = 0;
   for (const e of entries) {
     const name = enc.encode(e.name);
-    const packed = await deflateRaw(e.data);
-    const crc = crc32(e.data);
+    const data = typeof e.data === 'string' ? enc.encode(e.data) : e.data;
+    const packed = await deflateRaw(data);
+    const crc = crc32(data);
     const local = new DataView(new ArrayBuffer(30));
     local.setUint32(0, 0x04034b50, true);
     local.setUint16(4, 20, true);
@@ -54,7 +62,7 @@ export async function zip(entries: readonly ZipEntry[], when = new Date()): Prom
     local.setUint16(12, date, true);
     local.setUint32(14, crc, true);
     local.setUint32(18, packed.length, true);
-    local.setUint32(22, e.data.length, true);
+    local.setUint32(22, data.length, true);
     local.setUint16(26, name.length, true);
     local.setUint16(28, 0, true);
     parts.push(new Uint8Array(local.buffer), name, packed);
@@ -68,7 +76,7 @@ export async function zip(entries: readonly ZipEntry[], when = new Date()): Prom
     cd.setUint16(14, date, true);
     cd.setUint32(16, crc, true);
     cd.setUint32(20, packed.length, true);
-    cd.setUint32(24, e.data.length, true);
+    cd.setUint32(24, data.length, true);
     cd.setUint16(28, name.length, true);
     cd.setUint32(42, offset, true);
     central.push(new Uint8Array(cd.buffer), name);
@@ -81,16 +89,12 @@ export async function zip(entries: readonly ZipEntry[], when = new Date()): Prom
   end.setUint16(10, entries.length, true);
   end.setUint32(12, cdSize, true);
   end.setUint32(16, offset, true);
-  return new Blob([...parts, ...central, new Uint8Array(end.buffer)] as BlobPart[], { type: 'application/zip' });
-}
-
-/** Save a file the way every browser does: a temporary link, clicked. */
-export function download(name: string, blob: Blob): void {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = name;
-  document.body.append(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+  const all = [...parts, ...central, new Uint8Array(end.buffer)];
+  const out = new Uint8Array(all.reduce((s, p) => s + p.length, 0));
+  let at = 0;
+  for (const p of all) {
+    out.set(p, at);
+    at += p.length;
+  }
+  return out;
 }

@@ -228,7 +228,7 @@ export const en: Dict = {
   tabLabel: 'click tab',
   tabTop: 'tab top',
 
-  // not in the prototype: docs/decisions.md A12 – A17
+  // not in the prototype: docs/decisions.md A12 – A18
   openedOver: 'Project opened. Undo brings back the plan before it.',
   linkBad: 'The link didn’t open: it is damaged, or it comes from a newer version of the app.',
   fileBad: 'The file didn’t open. It has to be a project.json, saved here or taken from the ZIP.',
@@ -236,6 +236,9 @@ export const en: Dict = {
   readme: () => EXPORT_WORDS,
   range: (label, min, max, F) => `${label}: ${F.n(min)} to ${F.n(max)} mm.`,
   buildFailed: 'The files couldn’t be built. Try again; if that doesn’t help, reload the page: the plan stays.',
+  mf: 'Download 3MF',
+  mfTip: 'The whole set in one file for the slicer, with every copy it needs.',
+  mfDone: (n, F) => `Done: postcard-boxes.3mf — ${n} ${F.pl(n, ['box', 'boxes'])}. Open it in your slicer and arrange the boxes on its plates.`,
   v3Failed: 'The 3D view didn’t load. Check the connection and reload the page: the plan stays.',
   failed: {
     title: 'The plan didn’t open',

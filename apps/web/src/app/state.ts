@@ -56,8 +56,8 @@ export interface View {
   about: boolean;
   /** The fill's envelope-column stepper (0 – 3). */
   env: number;
-  /** ZIP progress. */
-  exporting: { k: number; n: number } | null;
+  /** What is being built for a download, the ZIP or the 3MF, and how far it is. */
+  exporting: { what: 'zip' | '3mf'; k: number; n: number } | null;
 }
 
 interface Saved {

@@ -93,6 +93,13 @@ test('the drawer fill, the print list and the files: ZIP, one STL, the project, 
   expect(drawing).toContain('▲ ПЕРЕД (Пн)');
   const want = BOM_CSV.trim().split('\n').map((l) => l.split(',').slice(0, 5).join(','));
   expect(z.text('bom.csv').trim().split('\n')).toEqual(want);
+  // the same set as one 3MF: a part per file, and all 32 boxes to print
+  const [mf] = await Promise.all([page.waitForEvent('download'), page.locator('.pfoot [data-act="3mf"]').click()]);
+  expect(mf.suggestedFilename()).toBe('postcard-boxes.3mf');
+  await expect(toast(page)).toHaveText('Готово: postcard-boxes.3mf — 32 коробки. Відкрийте його у слайсері й розставте коробки по столах.');
+  const model = readZip(readFileSync(await mf.path())).text('3D/3dmodel.model');
+  expect([...model.matchAll(/<object [^>]*name="([^"]+)"/g)].map((m) => `${m[1]}.stl`).sort()).toEqual(z.names.filter((n) => n.endsWith('.stl')).sort());
+  expect(model.match(/<item /g)).toHaveLength(32);
   const [stl] = await Promise.all([page.waitForEvent('download'), page.click('[data-act="stl"][data-file="utility_tray_29_2u_01_row_end.stl"]')]);
   expect(readFileSync(await stl.path()).length).toBeGreaterThan(84);
   const [proj] = await Promise.all([page.waitForEvent('download'), page.click('[data-act="save-proj"]')]);

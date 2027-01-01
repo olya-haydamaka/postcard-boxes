@@ -3,7 +3,7 @@ import type { ExportWords } from '@boxes/commands';
 /**
  * The shape of a language (D40: English is the key source). The words are design v2's, copied verbatim from
  * docs/prototype/src/pb2-i18n.js, pb-i18n.js (what v2 reuses) and pb2-about.js. What docs/decisions.md amends (A7, A8,
- * A11, A13, A14) and what it adds (A12 – A17, the last block) are the only differences: tests/i18n.test.ts holds every
+ * A11, A13, A14) and what it adds (A12 – A18, the last block) are the only differences: tests/i18n.test.ts holds every
  * string to the prototype.
  */
 export interface Fmt {
@@ -246,6 +246,9 @@ export interface Dict {
   readonly range: (label: string, min: number, max: number, F: Fmt) => string;
   /** What did not load or start (A16). */
   readonly buildFailed: string;
+  readonly mf: string;
+  readonly mfTip: string;
+  readonly mfDone: (boxes: number, F: Fmt) => string;
   readonly v3Failed: string;
   readonly failed: { readonly title: string; readonly text: string; readonly button: string };
   readonly touch: TouchWords;

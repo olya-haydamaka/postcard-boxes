@@ -104,8 +104,8 @@ const AMENDED_COPY: Record<string, Record<string, string>> = {
 };
 /** docs/decisions.md A13: the ZIP also holds a drawing of the plan. */
 const AMENDED_FN: Record<string, (theirs: string) => string> = { zipDone: (s) => s.replace('README.txt, ', 'README.txt, plan.svg, ') };
-/** Texts for what the prototype never had (docs/decisions.md A12 – A17). */
-const ADDED = ['openedOver', 'linkBad', 'fileBad', 'unread', 'readme', 'range', 'buildFailed', 'v3Failed', 'failed', 'touch'];
+/** Texts for what the prototype never had (docs/decisions.md A12 – A18). */
+const ADDED = ['openedOver', 'linkBad', 'fileBad', 'unread', 'readme', 'range', 'buildFailed', 'mf', 'mfTip', 'mfDone', 'v3Failed', 'failed', 'touch'];
 /** Engine checks the prototype never showed (D51, D56), in the app's words, for the sample data below (wall N, max 3). */
 const NEW_ISSUES: Record<string, Record<string, string>> = {
   uk: { 'box.sets.invalid': 'Замки на стінці Пн накладаються або виходять за її межі.', 'project.tooManyBoxes': 'План вміщує щонайбільше 3 коробок.' },

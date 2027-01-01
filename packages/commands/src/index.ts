@@ -6,3 +6,5 @@ export * from './export.ts';
 export * from './pictogram.ts';
 export * from './edit.ts';
 export * from './link.ts';
+export * from './zip.ts';
+export * from './threemf.ts';

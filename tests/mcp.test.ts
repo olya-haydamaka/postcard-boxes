@@ -67,6 +67,7 @@ describe('MCP server', () => {
     const files = readdirSync(out).sort();
     expect(files.filter((f) => f.endsWith('.stl'))).toHaveLength(6);
     expect(files).toEqual(expect.arrayContaining(['README.txt', 'plan.svg', 'bom.csv', 'project.json']));
+    expect(files).toContain('postcard-boxes.3mf');
     const k = await loadKernel();
     for (const f of files.filter((x) => x.endsWith('.stl'))) {
       const m = manifoldFromSTL(k, readFileSync(join(out, f)));

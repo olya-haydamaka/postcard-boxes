@@ -1,6 +1,6 @@
 {
   "name": "postcard-boxes",
-  "version": "26.12.1",
+  "version": "27.1.0",
   "private": true,
   "description": "Postcard boxes (Коробки для листівок): generator for 3D-printable modular storage boxes that lock together with a T-rail/T-slot and a snap-click flap. Runs in the browser; an agent can drive it over MCP.",
   "license": "MIT",

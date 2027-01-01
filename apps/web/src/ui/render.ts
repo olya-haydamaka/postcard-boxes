@@ -109,8 +109,16 @@ export function zipBtn(app: App, geo: Geometry, block = false): string {
   const { t: T, F } = app;
   const z = zipState(app);
   const ex = app.view.exporting;
-  const label = ex ? T.zipBusy(ex.k, ex.n, F) : T.zip(printRows(app, geo).files);
+  const label = ex?.what === 'zip' ? T.zipBusy(ex.k, ex.n, F) : T.zip(printRows(app, geo).files);
   return `<span class="tipw${block ? ' blockw' : ''}"${z.tip ? ` data-tip="${esc(z.tip)}"` : ''}><button class="pri${block ? ' full' : ''}" data-act="zip"${z.off ? ' disabled' : ''}>${esc(label)}</button></span>`;
+}
+
+/** The set as one file for the slicer (A18), beside the ZIP. */
+function mfBtn(app: App): string {
+  const { t: T, F } = app;
+  const z = zipState(app);
+  const ex = app.view.exporting;
+  return `<button data-act="3mf"${z.off ? ' disabled' : ''} title="${esc(z.tip || T.mfTip)}">${esc(ex?.what === '3mf' ? T.zipBusy(ex.k, ex.n, F) : T.mf)}</button>`;
 }
 
 /* ---------- header ---------- */
@@ -202,7 +210,7 @@ export function printList(app: App, geo: Geometry): string {
   return (
     `<div class="plist" data-screen-label="Print list"><div class="paper"><table class="bom"><thead><tr><th></th><th>${esc(T.thFile)}</th><th class="num">${esc(T.thQty)}</th><th class="num">${esc(T.thEach)}</th><th class="num">${esc(T.thTotal)}</th><th></th></tr></thead>` +
     `<tbody>${body}</tbody><tfoot><tr><td></td><td>${esc(totalsText(app, files, massG))}</td><td class="num">${d.layout.cells.length}</td><td></td><td class="num">${massG === undefined ? '…' : F.n(massG, 0)}</td><td></td></tr></tfoot></table>` +
-    `<div class="pfoot"><span class="sp"></span>${zipBtn(app, geo)}<button data-act="share">${esc(T.share)}</button><button data-act="save-proj">${esc(T.saveProj)}</button>${open}</div></div>` +
+    `<div class="pfoot"><span class="sp"></span>${zipBtn(app, geo)}${mfBtn(app)}<button data-act="share">${esc(T.share)}</button><button data-act="save-proj">${esc(T.saveProj)}</button>${open}</div></div>` +
     `<div class="cols2"><div class="blk"><h4>${esc(T.printSettings)}</h4><ul>${T.settingsLines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></div>` +
     `<div class="blk"><h4>${esc(T.assembly)}</h4><ul>${T.assemblyLines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></div></div></div>`
   );
@@ -344,7 +352,7 @@ export function panel(app: App, geo: Geometry): string {
   if (d.layout.cells.length) {
     p += `<div class="big">${pr.massG === undefined ? '…' : esc(F.kg(pr.massG))}</div><span class="muted">${esc(totalsText(app, pr.files, pr.massG))}</span>`;
   }
-  p += `${zipBtn(app, geo, true)}<div class="btns"><button data-act="tab" data-v="print"${d.layout.cells.length ? '' : ' disabled'}>${esc(T.openList)}</button></div>`;
+  p += `${zipBtn(app, geo, true)}<div class="btns">${mfBtn(app)}<button data-act="tab" data-v="print"${d.layout.cells.length ? '' : ' disabled'}>${esc(T.openList)}</button></div>`;
   h += sec(app, 'print', T.secPrint, p);
   return h;
 }
