@@ -58,6 +58,8 @@ test("without 'wasm-unsafe-eval' the kernel is refused: the CSP is enforced, in 
   // WebKit: "Refused to create a WebAssembly object because … the following Content Security Policy directive…";
   // Firefox: "call to WebAssembly.instantiate() blocked by CSP"
   expect(errors.join('\n')).toMatch(/WebAssembly.*(Content Security Policy directive|blocked by CSP)/i);
+  // a font may still be on its way through route.fetch; without this it fails after the test, and so does the run
+  await context.unrouteAll({ behavior: 'ignoreErrors' });
 });
 
 test('the site ships the licence of every package in it', async ({ request }) => {
